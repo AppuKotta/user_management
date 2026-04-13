@@ -82,4 +82,6 @@ public class UsersRequestDto {
 		return "UsersRequestDto [username=" + username + ", email=" + email + ", password=" + password + ", mobile="
 				+ mobile + ", dob=" + dob + ", gender=" + gender + ", address=" + address + ", dpUrl=" + dpUrl + "]";
 	}
+    
+    
 }
